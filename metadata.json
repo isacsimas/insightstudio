@@ -1,0 +1,6 @@
+{
+  "name": "INSIGHT STUDIO",
+  "description": "Cuidado, estilo e atenção aos detalhes. Canais oficiais, catálogo interativo de serviços e combos, e agendamento direto no Insight Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
