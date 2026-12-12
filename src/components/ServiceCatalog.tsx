@@ -40,7 +40,7 @@ export function ServiceCatalog() {
 
   return (
     <section id="catalogo" className="border-b border-white/10 bg-[#0B0F16] py-14 lg:py-20">
-      <div className="mx-auto max-w-6xl px-6">
+      <div className="mx-auto max-w-7xl px-6 lg:px-10">
         {/* Animated Numeric Highlights Strip */}
         <div className="mb-10 grid grid-cols-1 gap-3 border-b border-white/10 pb-8 sm:mb-12 sm:grid-cols-3 sm:gap-4 sm:pb-10">
           <motion.div

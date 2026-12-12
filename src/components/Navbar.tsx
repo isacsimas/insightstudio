@@ -18,7 +18,7 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-[#07090D]/[0.97]">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-8 px-6 py-4">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-8 px-6 lg:px-10 py-4">
         <a
           href="#inicio"
           className="font-brand text-lg font-extrabold tracking-[-0.04em] text-white whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0D74B8]"

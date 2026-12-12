@@ -36,32 +36,30 @@ export function HeroSection({onExploreCatalog}: HeroSectionProps) {
 
   return (
     <section id="inicio" className="border-b border-white/10 bg-[#07090D]">
-      {/* Upper Hero Area with Full-Bleed Barber Background ending cleanly at the dividing line */}
+      {/* Upper Hero Area: 100% Full-Bleed Barber Background ending cleanly at the dividing line */}
       <div className="relative overflow-hidden border-b border-white/15">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
           {!heroImgError && (
-            <div className="absolute inset-y-0 right-0 w-full lg:w-[78%] [-webkit-mask-image:linear-gradient(to_right,transparent_0%,#000_26%,#000_100%)] [mask-image:linear-gradient(to_right,transparent_0%,#000_26%,#000_100%)]">
-              <motion.img
-                src={STUDIO_IMAGES.hero}
-                alt=""
-                referrerPolicy="no-referrer"
-                onError={() => setHeroImgError(true)}
-                initial={{opacity: 0, scale: 1.03}}
-                animate={{opacity: 0.92, scale: 1}}
-                transition={{duration: 0.85, ease: EASE_OUT_EXPO}}
-                className="h-full w-full object-cover object-[28%_22%] sm:object-[25%_22%] will-change-transform"
-              />
-            </div>
+            <motion.img
+              src={STUDIO_IMAGES.hero}
+              alt=""
+              referrerPolicy="no-referrer"
+              onError={() => setHeroImgError(true)}
+              initial={{opacity: 0}}
+              animate={{opacity: 0.92}}
+              transition={{duration: 0.75, ease: EASE_OUT_EXPO}}
+              className="h-full w-full -scale-x-100 object-cover object-[50%_24%] will-change-transform"
+            />
           )}
 
-          {/* Subtle blue studio tint + left legibility gradient keeping the barber bright on the right */}
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(13,116,184,0.20)_0%,_transparent_60%)]" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#07090D] via-[#07090D]/65 via-45% to-transparent" />
+          {/* Balanced studio lighting + left legibility gradient without leaving a dead black margin */}
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(13,116,184,0.22)_0%,_transparent_60%)]" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#07090D]/90 via-[#07090D]/55 via-45% to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#07090D]/75 via-transparent to-[#07090D]/35" />
         </div>
 
         {/* Foreground Content Over the Image */}
-        <div className="relative z-10 mx-auto max-w-6xl px-6 pt-12 pb-14 sm:pt-16 sm:pb-16 lg:pt-24 lg:pb-24">
+        <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 pt-12 pb-14 sm:pt-16 sm:pb-16 lg:pt-24 lg:pb-24">
           <div className="max-w-xl">
             <motion.div
               initial={{opacity: 0, y: 14}}
@@ -131,7 +129,7 @@ export function HeroSection({onExploreCatalog}: HeroSectionProps) {
       </div>
 
       {/* Official Channels Section cleanly below the dividing line */}
-      <div id="canais" className="scroll-mt-24 mx-auto max-w-6xl px-6 py-8 sm:py-10">
+      <div id="canais" className="scroll-mt-24 mx-auto max-w-7xl px-6 lg:px-10 py-8 sm:py-10">
         <motion.div
           initial={{opacity: 0, y: 16}}
           whileInView={{opacity: 1, y: 0}}

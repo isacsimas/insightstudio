@@ -8,7 +8,7 @@ export function Footer() {
         whileInView={{opacity: 1, y: 0}}
         viewport={{once: true, amount: 0.1}}
         transition={{duration: 0.4, ease: [0.16, 1, 0.3, 1]}}
-        className="mx-auto flex max-w-6xl flex-col gap-2 px-6 text-xs sm:flex-row sm:items-center sm:justify-between"
+        className="mx-auto flex max-w-7xl flex-col gap-2 px-6 lg:px-10 text-xs sm:flex-row sm:items-center sm:justify-between"
       >
         <span className="font-brand font-extrabold tracking-[-0.03em] text-white">
           INSIGHT. STUDIO
